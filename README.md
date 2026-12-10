@@ -12,8 +12,8 @@ This project asks whether longer gaps between MBTA Orange Line trains change how
 |---|---|
 | `report/` | Report in Word and PDF (IEEE template) |
 | `data/` | Collected arrivals and dock-availability CSV files |
-| `picture/` | Figures used in the report (PNG) |
-| `code/` | Jupyter notebook with all analysis code |
+| `graph/` | Figures used in the report (PNG) |
+| `codes/` | Jupyter notebook with all analysis code |
 
 ## Data citation
 
