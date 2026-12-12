@@ -30,7 +30,7 @@ Collected with https://github.com/falveym/MBTA-OrangeLine-BikeShare and copied h
 
 | Folder | Files | Dates |
 |---|---|---|
-| `raw/` | `arrivals_YYYY-MM-DD.csv`, `bikes_YYYY-MM-DD.csv` (collector) | 2026-10-31 to 2026-12-09 |
+| `raw/` | `arrivals_YYYY-MM-DD.csv`, `bikes_YYYY-MM-DD.csv` (collector) | 2026-10-31 to 2026-12-11 |
 | `backfill/` | `lamp_arrivals_YYYY-MM-DD.csv` (MBTA LAMP) | 2026-10-31 to 2026-11-07 |
 
 Collection hours: 04:45 to 01:30 America/New_York. Timestamps include their UTC offset.
