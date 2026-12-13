@@ -12,7 +12,7 @@ This project asks whether longer gaps between MBTA Orange Line trains make bikes
 
 | Path | Contents |
 |---|---|
-| `codes/` | `analysis.ipynb`, the Jupyter notebook with all analysis code |
+| `code/` | `analysis.ipynb`, the Jupyter notebook with all analysis code |
 | `data/` | Collected train-arrival and dock-availability CSV files (see [Data](#data)) |
 | `graph/` | Figures used in the report (PNG), written by the notebook |
 | `report/` | Final report in Word and PDF (IEEE template): `Final_Report.docx`, `Final_Report.pdf` |
@@ -26,16 +26,16 @@ Requires Python 3.10 or newer. From the repository root:
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cd codes
+cd code
 jupyter notebook analysis.ipynb
 ```
 
-In Jupyter, choose **Kernel › Restart Kernel and Run All Cells**. The notebook reads from `../data/` and saves every figure to `../graph/`, so it must be run from inside `codes/`.
+In Jupyter, choose **Kernel › Restart Kernel and Run All Cells**. The notebook reads from `../data/` and saves every figure to `../graph/`, so it must be run from inside `code/`.
 
 To rerun without opening the browser:
 
 ```bash
-cd codes
+cd code
 jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
 ```
 
