@@ -15,6 +15,17 @@ This project asks whether longer gaps between MBTA Orange Line trains change how
 | `graph/` | Figures used in the report (PNG) |
 | `code/` | Jupyter notebook with all analysis code |
 
+## Running the analysis
+Requires Python 3.10 or newer.
+pip install -r requirements.txt
+    python -m venv .venv
+    source .venv/bin/activate        # Windows: .venv\Scripts\activate
+    pip install -r requirements.txt
+    cd code
+    jupyter notebook analysis.ipynb
+
+Run all cells. The figures are written to `graph/`.
+
 ## Data citation
 
 - Massachusetts Bay Transportation Authority, GTFS-Realtime VehiclePositions feed. https://www.mbta.com/developers/gtfs-realtime
