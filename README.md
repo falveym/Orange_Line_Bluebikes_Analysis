@@ -4,7 +4,7 @@ DATA 3125 Individual Project, Fall 2026, Mike Falvey
 
 ## Abstract
 
-This project asks whether longer gaps between MBTA Orange Line trains change how quickly bikes leave Bluebikes docks near the line. Train arrivals and dock availability were collected from public real-time feeds on two segments: Forest Hills to Ruggles, which runs beside the Southwest Corridor bike path, and Malden Center to Sullivan Square, which has no parallel path. A linear regression using recent headways, time features and segment predicts the 15-minute change in available bikes and is compared with a time-of-day baseline using RMSE and R². Results are in progress.
+This project asks whether longer gaps between MBTA Orange Line trains change how quickly bikes leave Bluebikes docks near the line. Train arrivals and dock availability were collected from public real-time feeds on two segments: Forest Hills to Ruggles, which runs beside the Southwest Corridor bike path, and Malden Center to Sullivan Square, which has no parallel path. A linear regression using recent headways, time features and segment predicts the 15-minute change in available bikes and is compared with a time-of-day baseline using RMSE and R². Data cover October 31 to December 11, 2026 (33 service days).
 
 ## Repository structure
 
